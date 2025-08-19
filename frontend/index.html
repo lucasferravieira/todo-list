@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <div id="weather-info">
+            <p>Carregando informações do clima...</p>
+        </div>
+
+        <h1>Minha Lista de Tarefas</h1>
+        
+        <form id="task-form">
+            <input type="text" id="task-title" placeholder="Título da tarefa" required>
+            <textarea id="task-description" placeholder="Descrição da tarefa (opcional)"></textarea>
+            <button type="submit">Adicionar Tarefa</button>
+        </form>
+
+        <div id="tasks-container">
+            <h2>Tarefas</h2>
+            <ul id="task-list">
+                </ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

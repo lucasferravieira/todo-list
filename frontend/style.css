@@ -1,0 +1,162 @@
+/* --- Estilos Gerais --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- Container Principal da Aplicação --- */
+.app-container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* --- Estilos do Formulário --- */
+#task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#task-form input,
+#task-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+#task-form button {
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#task-form button:hover {
+    background-color: #45a049;
+}
+
+/* --- Estilos da Lista de Tarefas --- */
+#tasks-container h2 {
+    color: #555;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+#task-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#task-list li {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    
+    /* Configura o li como referência para o posicionamento do botão */
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#task-list li.completed {
+    background-color: #e0ffe0;
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-text {
+    /* Ocupa todo o espaço disponível e força a quebra do texto */
+    flex-grow: 1;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    max-width: 90%; /* Limita a largura do texto para deixar espaço para o botão */
+}
+
+.task-text span {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.task-description {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.delete-btn {
+    /* Posicionamento absoluto, sem interferir no fluxo do texto */
+    position: absolute;
+    top: 50%; /* Alinha o topo do botão no meio do contêiner */
+    right: 5px;
+    transform: translateY(-50%); /* Move o botão para cima em 50% da sua própria altura */
+    
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #da190b;
+}
+
+/* --- Estilos da Seção de Clima --- */
+#weather-info {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f0f8ff;
+    color: #555;
+}
+
+/* Novo: Estiliza o conteúdo do clima */
+.weather-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.weather-icon {
+    font-size: 3em;
+}
+
+.weather-text {
+    text-align: left;
+    margin: 0;
+    line-height: 1.2;
+}
